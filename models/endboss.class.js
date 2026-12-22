@@ -116,12 +116,7 @@ class Endboss extends MovableObject {
     }
 
     /**
-    * Starts boss behavior and animation loops.
-    */
-    /**
     * Starts the endboss animation and AI behavior loop.
-    * 
-    * @param {number} i Counter for first-contact jump animation timing.
     */
     animate() {
         let i = 0;
@@ -159,6 +154,10 @@ class Endboss extends MovableObject {
         } else if (this.firstContact) {
             this.animationAttack();
         }
+        // if (this.x < 4400 ) {
+        //     this.x = 5000;
+        //     this.playAnimation(this.IMAGES_WALKING);
+        // }
         if (world.character.x > this.x + 100) {
             this.playAnimation(this.IMAGES_WALKING);
         }
